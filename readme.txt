@@ -31,7 +31,7 @@ Click the preview icon on any endpoint to fetch its live REST API response in an
 Find any endpoint instantly with keyboard search (Ctrl/Cmd+F) and result highlighting. Filter by status, route type, method, or namespace to focus on what matters.
 
 **Security logging**
-Every blocked request is logged with IP address, endpoint, user agent, and timestamp — so you always know what's being probed. Filter logs by IP, endpoint, or date range. Logs auto-clean after 30 days by default (adjustable from 7 to 90 days).
+Every blocked request is logged with IP address, endpoint, user agent, and timestamp — so you always know what's being probed. Filter logs by search term, IP, endpoint, or date range. Logs auto-clean after 30 days by default (adjustable from 7 to 90 days).
 
 **Clean and accessible**
 Built to WordPress admin standards. Fully keyboard-navigable with screen reader support.
