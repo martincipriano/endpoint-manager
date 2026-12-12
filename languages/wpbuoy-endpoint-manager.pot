@@ -2,14 +2,14 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: WPBuoy Endpoint Manager 2.4.3\n"
+"Project-Id-Version: WPBuoy Endpoint Manager 2.4.4\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wpbuoy-endpoint-manager\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-19T08:44:09+00:00\n"
+"POT-Creation-Date: 2026-12-12T06:00:42+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: wpbuoy-endpoint-manager\n"
@@ -395,12 +395,12 @@ msgstr ""
 
 #: partials/admin/page-settings.php:125
 #: wpbuoy-endpoint-manager.php:1652
-msgid "Endpoint preview — inspect live API responses in an inline modal"
+msgid "Activity tracking — log allowed requests to the endpoints you choose, with the request payload"
 msgstr ""
 
 #: partials/admin/page-settings.php:126
 #: wpbuoy-endpoint-manager.php:1653
-msgid "Intuitive admin UI — namespace accordion, live search, and multi-criteria filters"
+msgid "Security log tools — block IPs straight from the log and export it to CSV"
 msgstr ""
 
 #: wpbuoy-endpoint-manager.php:387

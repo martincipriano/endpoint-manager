@@ -2,9 +2,9 @@
 Contributors: martincipriano
 Tags: rest api, rest api security, disable rest api, endpoint manager, api security
 Requires at least: 5.9
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.4.3
+Stable tag: 2.4.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -106,6 +106,12 @@ No. Viewing, searching, filtering, previewing endpoints (static and dynamic), bl
 7. Built-in contextual help with links to the knowledge base, FAQs, and support.
 
 == Changelog ==
+
+= 2.4.4 =
+* Fixed: the upgrade banners no longer list endpoint preview and the admin interface as Pro features — both are free
+* Changed: the Security Logs date range filter is now shown by default
+* Changed: the Clear Filters button now matches WordPress's button style and lines up with the other filter controls
+* Updated: tested up to WordPress 7.2
 
 = 2.4.3 =
 * Security: searching the Logs could run script code carried in a logged request URL or User-Agent — search highlights no longer pass log data through HTML
@@ -231,6 +237,9 @@ No. Viewing, searching, filtering, previewing endpoints (static and dynamic), bl
 * Organized by namespace
 
 == Upgrade Notice ==
+
+= 2.4.4 =
+Fixes the wording of the upgrade banners, shows the date range filter on the Logs page by default, and aligns the Clear Filters button. Tested with WordPress 7.2.
 
 = 2.4.3 =
 Security fixes for the Logs search and the admin bypass, and blocks on nested routes now take effect. Requires WordPress 5.9 or later.
