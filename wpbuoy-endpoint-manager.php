@@ -1971,7 +1971,7 @@ class Wpbyem_Endpoint_Manager {
 			'endpoint' => __( 'Endpoint', 'wpbuoy-endpoint-manager' ),
 			'date'     => __( 'Date Range', 'wpbuoy-endpoint-manager' ),
 		);
-		$default_visible = array( 'ip', 'endpoint' );
+		$default_visible = array( 'ip', 'endpoint', 'date' );
 
 		return $screen_settings
 			. $this->render_filter_visibility_fieldset( $filters, $default_visible )

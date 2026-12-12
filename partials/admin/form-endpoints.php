@@ -87,7 +87,7 @@ if ( ! defined( 'WPINC' ) ) {
 
 		<div class="control-group">
 			<label>&nbsp;</label>
-			<button type="button" id="clear-filters" class="rest-api-clear-filters">
+			<button type="button" id="clear-filters" class="button button-secondary rest-api-clear-filters">
 				<?php esc_html_e( 'Clear Filters', 'wpbuoy-endpoint-manager' ); ?>
 			</button>
 		</div>

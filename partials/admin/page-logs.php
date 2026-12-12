@@ -62,18 +62,18 @@ if ( ! defined( 'WPINC' ) ) {
 					</select>
 				</div>
 
-				<div class="control-group" data-filter-key="date" style="display:none">
+				<div class="control-group" data-filter-key="date">
 					<label for="logs-date-from"><?php esc_html_e( 'From', 'wpbuoy-endpoint-manager' ); ?></label>
 					<input type="date" id="logs-date-from" class="rest-api-filter-date" value="<?php echo esc_attr( $filters['date_from'] ); ?>">
 				</div>
 
-				<div class="control-group" data-filter-key="date" style="display:none">
+				<div class="control-group" data-filter-key="date">
 					<label for="logs-date-to"><?php esc_html_e( 'To', 'wpbuoy-endpoint-manager' ); ?></label>
 					<input type="date" id="logs-date-to" class="rest-api-filter-date" value="<?php echo esc_attr( $filters['date_to'] ); ?>">
 				</div>
 
 				<div class="control-group">
-					<button type="button" id="logs-clear-filters" class="rest-api-clear-filters" data-clear-url="<?php echo esc_url( $logs_page_url ); ?>">
+					<button type="button" id="logs-clear-filters" class="button button-secondary rest-api-clear-filters" data-clear-url="<?php echo esc_url( $logs_page_url ); ?>">
 						<?php esc_html_e( 'Clear Filters', 'wpbuoy-endpoint-manager' ); ?>
 					</button>
 				</div>

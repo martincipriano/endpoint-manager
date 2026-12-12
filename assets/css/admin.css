@@ -604,29 +604,9 @@ mark {
 	outline: 2px solid transparent;
 }
 
+/* Clear Filters takes WordPress's .button.button-secondary look (same as Clear All Logs); only layout lives here. */
 .rest-api-clear-filters {
-	padding: 6px 12px;
-	font-size: 13px;
-	border: 1px solid #2271b1; /* WordPress link blue */
-	border-radius: 3px;
-	background: #fff;
-	color: #2271b1;
-	cursor: pointer;
-	transition: all 0.15s ease-in-out;
-	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
-	height: 30px;
 	white-space: nowrap;
-}
-
-.rest-api-clear-filters:hover {
-	background: #2271b1;
-	color: #fff;
-}
-
-.rest-api-clear-filters:focus {
-	border-color: #2271b1;
-	box-shadow: 0 0 0 1px #2271b1;
-	outline: 2px solid transparent;
 }
 
 .rest-api-filter-date {
@@ -1582,4 +1562,25 @@ button[disabled] {
 
 .wpbyem-import-file {
 	display: none;
+}
+
+/* Filter row — one shared control height so the search input, selects, date inputs
+   and the Clear Filters button line up (matches the 40px WordPress 7.x admin controls). */
+.rest-api-controls-container {
+	--wpbyem-control-height: 40px;
+}
+
+.rest-api-search,
+.rest-api-filter-select,
+.rest-api-filter-date,
+.rest-api-clear-filters {
+	box-sizing: border-box;
+	height: var(--wpbyem-control-height, 40px);
+	min-height: var(--wpbyem-control-height, 40px);
+}
+
+.rest-api-clear-filters {
+	padding-top: 0;
+	padding-bottom: 0;
+	line-height: calc(var(--wpbyem-control-height, 40px) - 2px);
 }
