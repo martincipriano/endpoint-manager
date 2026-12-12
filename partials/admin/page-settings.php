@@ -122,8 +122,8 @@ $log_retention     = isset( $settings['log_retention_days'] ) ? (int) $settings[
 						<li><?php esc_html_e( 'Block any REST API endpoint with a configurable response code and message', 'wpbuoy-endpoint-manager' ); ?></li>
 						<li><?php esc_html_e( 'Rate limiting — global and per-endpoint request thresholds', 'wpbuoy-endpoint-manager' ); ?></li>
 						<li><?php esc_html_e( 'IP Block List — manual blocks, auto-block, and allowlist', 'wpbuoy-endpoint-manager' ); ?></li>
-						<li><?php esc_html_e( 'Endpoint preview — inspect live API responses in an inline modal', 'wpbuoy-endpoint-manager' ); ?></li>
-						<li><?php esc_html_e( 'Intuitive admin UI — namespace accordion, live search, and multi-criteria filters', 'wpbuoy-endpoint-manager' ); ?></li>
+						<li><?php esc_html_e( 'Activity tracking — log allowed requests to the endpoints you choose, with the request payload', 'wpbuoy-endpoint-manager' ); ?></li>
+						<li><?php esc_html_e( 'Security log tools — block IPs straight from the log and export it to CSV', 'wpbuoy-endpoint-manager' ); ?></li>
 					</ul>
 				</div>
 			</div>

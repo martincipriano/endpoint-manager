@@ -1649,8 +1649,8 @@ class Wpbyem_Endpoint_Manager {
 					__('Block any REST API endpoint with a configurable response code and message', 'wpbuoy-endpoint-manager'),
 					__('Rate limiting — global and per-endpoint request thresholds', 'wpbuoy-endpoint-manager'),
 					__('IP Block List — manual blocks, auto-block, and allowlist', 'wpbuoy-endpoint-manager'),
-					__('Endpoint preview — inspect live API responses in an inline modal', 'wpbuoy-endpoint-manager'),
-					__('Intuitive admin UI — namespace accordion, live search, and multi-criteria filters', 'wpbuoy-endpoint-manager'),
+					__('Activity tracking — log allowed requests to the endpoints you choose, with the request payload', 'wpbuoy-endpoint-manager'),
+					__('Security log tools — block IPs straight from the log and export it to CSV', 'wpbuoy-endpoint-manager'),
 				),
 				'cta_url'  => 'https://wpbuoy.com/product/endpoint-manager/#pricing',
 			)
